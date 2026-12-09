@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Little World ♡</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="hearts" id="hearts"></div>
+
+  <audio id="music" src="song.mp3" loop></audio>
+
+  <!-- Password -->
+  <section id="lock" class="screen active">
+    <div class="lock-card">
+      <div class="flower">🫂</div>
+      <h1>You're not just an ordinary person in my life✨❣️</h1>
+      <p>My Fav Person❤️</p>
+      <input type="password" id="password" placeholder="Enter the secret password">
+      <button onclick="unlock()">♡Open♡</button>
+      <p id="error"></p>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="home" class="screen">
+    <div class="main-card">
+      <p class="english">A Little Surprise For You</p>
+      <h1>enba♡jojo</h1>
+      <div class="big-heart"> <h1>بحبك🫂</h1></div>
+      <p> كل حكاية وليها بداية .. وانت أحلى بداية ف حياتي عموما💋</p>
+      <button onclick="showPage('letter')">Continue ♡</button>
+    </div>
+  </section>
+
+  <!-- Letter -->
+  <section id="letter" class="screen">
+    <div class="paper">
+      <h2>💌 To My Favorite Person 💌</h2>
+      <p>
+        مصطفى حبيبي..❤️
+        <br><br>
+        يمكن الكلام ال هقوله مش هيقدر يوصف كل ال جوايا بجد بس هو من قلبي ...
+        بس انا عايزه اقولك اني بحبك اوي وانت مليت عليا حياتي ودنيتي كلها 
+        ومبقتش عايزه غيرك من الدنيا كلها انت بس ال عيزاك دايما جمبي عشان انا من غيرك 
+        هتوه مش هعرف بجد مش هعرف استوعب يعني اي جني من غير مصطفي ف حقيقي 
+        والله هتوه من غيرك خليك جمبي عشان مليش غيرك بجد🫂🫂🫂
+       
+        <br><br>
+        عموما وجودك ف حياتي هو ال مخليني مكمله لحد دلوقتي انت الوحيد ال بتشجعني وبتقويني 
+        انت الوحيد ال قريب مني انت الوحيد ال عارف كل تفاصيل حياتي انت الوحيد ال بتقبل منك اي حاجه🫂🫂🫂
+        
+        <br><br>
+        بتمني ان احنا مفيش اي حاجه تقدر تفرقنا ولا تبعدنا عن بعض
+        ونفضل مكملين سوا للاخر🫂🫂🫂
+          <br><br>
+        تعرف ان انت احلا حاجه خلقها ربنا والله وبحمد ربنا مليون مره ان انت بقيت ف حياتي🫂🫂🫂
+        <br><br>
+        انت مش بس حد دخل حياتي صدفه وحبيته لا والله انت ابني وحبيبي ونور عيوني وعوضتني عن الاخ 
+        انت عوضتني عن الدنيا كلها والله انت حرفيا بقيت دنيتي وحياتي كلها ومقدرش اعيش من غيرك والله يمصطفي
+        انا بحبك اوي اوي يمصطفي🫂🫂🫂
+             <br><br>
+         يمكن بيجي علينا اوقات بنكون متخانقين اوي فيها ومحدش طايق التاني بس انا عارفه انو غصب عنك وانت 
+         عارف انو غصب عني وف الاخر بنرجع عشان ملناش غير بعض ومحدش هيستحملنا غيرنا🫂🫂🫂
+      </p>
+      <div class="signature">♡Forever♡</div>
+      <button onclick="showPage('memories')">Our Memories📸</button>
+    </div>
+  </section>
+
+  <!-- Memories -->
+  <section id="memories" class="screen">
+    <div class="content">
+      <p class="english">Our Beautiful Moments</p>
+      <h1>Our Memories♡</h1>
+      <p>date🫂❤️</p>
+
+      <div class="photo-grid">
+        <div class="photo" data-message="دا احلا حاجه ف حياتي❤️">
+          <img src="file_00000000c67081f4a7b846cfef133d0a.png" alt="Memory 1">
+        </div>
+        <div class="photo" data-message="🫂💗">
+          <img src="IMG-20260504-WA0455.jpg" alt="Memory 2">
+        </div>
+        <div class="photo" data-message="♡">
+          <img src="VideoCapture_٢٠٢٦٠٥٠٤-٢١٣٤٤٤.jpg" alt="Memory 3">
+        </div>
+        <div class="photo" data-message="صارفين ومكلفين وكده😂">
+          <img src="IMG-20260504-WA0468.jpg" alt="Memory 4">
+        </div>
+        <div class="photo" data-message="بحبك اوي اوي🫂">
+          <img src="IMG-20260504-WA0548.jpg" alt="Memory 5">
+        </div>
+        <div class="photo" data-message="اقصر من كد مشوفتش🙂">
+          <img src="IMG-20260504-WA0569.jpg" alt="Memory 6">
+        </div>
+      </div>
+
+      <div id="memoryMessage">اضغط ع الصور💌</div>
+      <button onclick="showPage('counter')">Our Story ♡</button>
+    </div>
+  </section>
+
+  <!-- Counter -->
+  <section id="counter" class="screen">
+    <div class="main-card">
+      <p class="english">Every Second With You</p>
+      <h1>بقالنا قد اي سوا💗</h1>
+      <div id="timer" class="timer">Loading...</div>
+      <p>وكل يوم بيعدي هحبك اكتر من ال قبله❤️</p>
+      <button onclick="showPage('videos')">Our Video Memories🎬</button>
+    </div>
+  </section>
+
+  <!-- Videos -->
+  <section id="videos" class="screen">
+    <div class="content">
+      <p class="english">Our Special Moments</p>
+      <h1>Our Videos 🎥</h1>
+      <p>كل ال date ال نزلناهم سوا💗</p>
+
+      <div class="video-grid">
+        <video controls playsinline preload="metadata">
+          <source src="VID-20260506-WA0327.mp4" type="video/mp4">
+        </video>
+
+        <video controls playsinline preload="metadata">
+          <source src="VID-20260205-WA0857.mp4" type="video/mp4">
+        </video>
+
+        <video controls playsinline preload="metadata">
+          <source src="2026-12-08-104923543_compressed_compressed.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <button onclick="showPage('final')">Next💌</button>
+    </div>
+  </section>
+
+  <!-- Final Page -->
+  <section id="final" class="screen">
+    <div class="content">
+      <div class="big-heart">🫂💋</div>
+      <p class="english">Just Between Us</p>
+      <h1>شاتات بينا💌</h1>
+      <p>هنا ف حجات عمرها ماتتنسي🫂❤️</p>
+
+   
+   
+   
+   
+   <div class="photo-grid chat-grid">
+        <div class="photo" data-message="❤️">
+          <img src="Screenshot_٢٠٢٦١٢٠٨-١٢٥٥٤٩_WhatsApp.jpg" alt="Memory 1">
+        </div>
+        <div class="photo" data-message="🫂💗">
+          <img src="Screenshot_٢٠٢٦١٢٠٨-١٢٥٦٤٤_WhatsApp.jpg" alt="Memory 2">
+        </div>
+        <div class="photo" data-message="♡">
+          <img src="Screenshot_٢٠٢٦١٢٠٨-١٢٥٧٢٦_WhatsApp.jpg" alt="Memory 3">
+        </div>
+        <div class="photo" data-message="🙈">
+          <img src="Screenshot_٢٠٢٦١٢٠٨-١٢٥٨٣٧_WhatsApp.jpg" alt="Memory 4">
+        </div>
+        <div class="photo" data-message="🫂">
+          <img src="Screenshot_٢٠٢٦١٢٠٨-١٣٠٢١٧_WhatsApp.jpg" alt="Memory 5">
+        </div>
+        <div class="photo" data-message="💌">
+          <img src="Screenshot_٢٠٢٦١٢٠٨-١٣١٧١٤_WhatsApp.jpg" alt="Memory 6">
+        </div>
+      </div>
+ 
+ 
+ 
+   
+   
+    <p class="ending">I Love You Mostafa ♡</p>
+      <button onclick="showPage('home')">Back To Beginning ♡</button>
+    </div>
+    
+    
+    <div class="image-viewer" id="imageViewer">
+  <button class="close-viewer" onclick="closeImage()">×</button>
+  <img id="fullImage" src="" alt="Full Memory">
+</div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+   
+   
+   
+   
+   
+   
+ 
+
+  
